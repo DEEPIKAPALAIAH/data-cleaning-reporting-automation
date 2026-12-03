@@ -1,0 +1,7 @@
+﻿customer,amount,order_date,region,units
+Alice,120.5,2024-01-05,North,2.0
+Bob,0.0,2024-05-02,South,3.0
+Alice,0.0,2024-01-05,North,2.0
+Cara,89.99,,West,1.0
+Dan,250.0,2024-03-15,East,0.0
+Eve,45.25,2024-04-02,South,5.0

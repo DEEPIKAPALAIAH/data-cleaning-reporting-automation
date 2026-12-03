@@ -1,0 +1,6 @@
+﻿column,data_type,missing_count,missing_percent,unique_values
+customer,object,0,0.0,5
+amount,float64,0,0.0,5
+order_date,datetime64[ns],1,16.67,4
+region,object,0,0.0,4
+units,float64,0,0.0,5

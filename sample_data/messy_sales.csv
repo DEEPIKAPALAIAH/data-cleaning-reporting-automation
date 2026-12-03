@@ -1,0 +1,8 @@
+customer,amount,order_date,region,units
+" Alice ",120.50,2024-01-05," north ",2
+BOB,not-a-number,05/02/2024,South,3
+" alice ",,2024/01/05,NORTH,2
+Cara,89.99,not-a-date,west,1
+Dan,250,2024-03-15,East,
+Eve,45.25,2024-04-02,South,5
+Eve,45.25,2024-04-02,South,5
